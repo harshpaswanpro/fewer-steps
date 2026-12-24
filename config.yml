@@ -1,0 +1,23 @@
+# Everything here is made up. I had no company data.
+aisles: 12
+bays: 12                  # on each side of an aisle
+aisle_gap: 3.2            # metres between aisles
+bay: 1.4                  # metres
+table: 4                  # metres from the packing table to the first shelf
+categories: 12            # products are split evenly between them
+days: 30
+orders: 1200              # on a normal day
+festive: [10, 20]         # days
+festive_orders: 1.4
+festive_mix: [0.4, 3.2]   # each category sells between 0.4 and 3.2 times as much in the festive days
+after_mix: [0.6, 1.8]     # and it does not go back to exactly what it was
+lines: [0.45, 0.3, 0.15, 0.1]     # share of orders with 1, 2, 3 or 4 products
+per_trip: 6               # orders a person collects in one trip
+walk: 1.2                 # metres a second
+pick: 9                   # seconds for one product
+start: 60                 # seconds to start and finish a trip
+look_back: 3              # days of sales used to decide what sells well
+hot: 70                   # how many products count as best sellers
+moves: 15                 # products that can change place in one night
+move_time: 150            # seconds of handling for one change of place
+pool: 60                  # orders to look at when grouping similar ones
