@@ -4,7 +4,11 @@ In a warehouse, people spend much of the day walking. In a festive week, orders 
 
 **[Open the warehouse](https://harshpaswanpro.github.io/fewer-steps/)**
 
-![A warehouse with twelve aisles. Best sellers are red, the floor is pink where people walk most, and a yellow line shows one trip.](assets/steps.png)
+![The warehouse at walking height: orange and blue racks full of cartons, aisle numbers above and a cart with coloured boxes.](assets/hall.jpg)
+
+Twelve orders are waiting and your cart takes six. Choose them on the scanner, push the cart through the aisles, and compare your metres with the oldest six and with the computer.
+
+![The hall from above: coloured lights over the chosen products and the walking line on the floor.](assets/choose.jpg)
 
 ## What it found
 
@@ -31,7 +35,7 @@ The result stayed the same when I made sales swing far more, and when seven days
 - `src/steps/model.py` makes orders from a sales ranking that shifts by category in the festive days and does not fully shift back.
 - A person goes along the front, enters each aisle only as deep as needed and comes back. Time covers walking, picking, starting a trip and moving products.
 - Similar orders: a trip starts with the oldest order, then adds the waiting order that needs the fewest extra metres, again and again.
-- `web/` runs the same model for one festive day in the browser. A test checks that it matches Python.
+- `web/` runs the same model for one festive day in the browser, in a 3D warehouse made in code with three.js (`hall.js`). A test checks that it matches Python.
 
 ```
 pip install -e ".[dev]"
