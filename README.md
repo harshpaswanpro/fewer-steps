@@ -1,5 +1,7 @@
 # Fewer steps
 
+> **How do you cut walking in a busy warehouse?** Moving best sellers every night gave nothing. Collecting similar orders together gave 18% more.
+
 In a warehouse, people spend much of the day walking. In a festive week, orders jump and different products sell. This project simulates 30 days with such a peak and compares four ways to keep the walking short. You can also plan a trip yourself and try to beat the computer.
 
 **[Open the warehouse](https://harshpaswanpro.github.io/fewer-steps/)**
