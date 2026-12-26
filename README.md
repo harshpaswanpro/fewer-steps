@@ -51,3 +51,5 @@ The warehouse, the products, the orders and all the times are simulated (`config
 The model leaves out crowded aisles, heavy or fragile products, urgent orders, and the time to sort a mixed cart at the table. Sorting would take away part of the gain.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
